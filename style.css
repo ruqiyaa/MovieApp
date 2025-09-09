@@ -1,0 +1,107 @@
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0;
+    background-color: rgb(20, 0, 14);
+}
+
+.header{
+    width: 700px;
+    text-align: center;
+    margin: 30px auto;
+}
+
+input{
+    width: 560px;
+    padding: 16px 20px;
+    font-size: 16px;
+    background-color: rgb(222, 166, 250);
+    border: none;
+    transition: 0.3s;
+    border-radius: 12px 0 0 12px;
+    font-color: black;
+}
+input::placeholder{
+    color: white;
+    opacity: 1;
+}
+input:hover{
+    background-color: rgb(201, 107, 249);
+}
+input:focus{
+    background-color: rgb(201, 107, 249);
+}
+
+button{
+    width: 135px;
+    padding: 16px 20px;
+    font-size: 16px;
+    border: none;
+    background-color: rgba(71, 2, 100, 0.887);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 0 12px 12px 0;
+}
+
+button:hover{
+    background-color: rgba(109, 2, 155, 0.887);
+}
+
+.logo{
+    width: 150px;
+    height: 150px;
+}
+
+.headerh1{
+    color: pink;
+    margin-top: 3px;
+    font-weight: 200;
+}
+.movieh1{
+    color: rgb(185, 87, 255);
+    margin-top: 3px;
+    font-weight: 700;
+    font-size: 40px;
+}
+
+.errorh1{
+    color: pink;
+    margin-top: 3px;
+    font-weight: 200;
+}
+
+.card{
+    width: 700px;
+    margin: 30px auto;
+}
+
+.flexx{
+    display: flex;
+    gap: 20px;
+}
+p{
+    color: rgb(251, 228, 232);
+}
+.hidden{
+    display: none;
+}
+
+.error{
+    text-align: center;
+}
+
+.suggestion{
+    background-color: rgba(53, 0, 49, 0.788);
+    color: rgb(255, 198, 252);
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 3px 12px;
+    margin: 10px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+}
+.banner{
+    position: relative;
+}
